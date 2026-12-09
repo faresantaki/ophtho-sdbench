@@ -2,7 +2,7 @@
 
 Public reproducibility repository accompanying **"Sequential Reasoning in Ophthalmology using Large Language Models."**
 
-This repository releases the complete **Ophthalmology SDBench AI evaluation harness** (adapted from Microsoft's [SDBench](https://github.com/microsoft/sdbench)), including the single-agent and role-structured MAI-DxO agents, frozen ophthalmology Gatekeeper and GPT-5 Judge prompts, 5-domain ophthalmology rubric judge, 2024 CMS Medicare ophthalmology CPT costing module, batch runners, and the 100 public ophthalmology clinical vignettes (Sevgi et al., [arXiv:2510.22414](https://arxiv.org/abs/2510.22414)). Raw encounter transcripts, participant exports, and the custom clinician web platform are not included.
+This repository releases the complete **Ophthalmology SDBench AI evaluation harness** (adapted from Microsoft's [SDBench](https://github.com/microsoft/sdbench)), including the single-agent and role-structured MAI-DxO agents, frozen ophthalmology Gatekeeper and GPT-5 Judge prompts, 5-domain ophthalmology rubric judge, 2024 CMS Medicare ophthalmology CPT costing module, batch runners, and the 100 public ophthalmology clinical vignettes (Sevgi et al., [arXiv:2510.22414](https://arxiv.org/abs/2510.22414)).
 
 ---
 
