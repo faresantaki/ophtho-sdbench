@@ -1,0 +1,227 @@
+{
+  "dataset": "ophtho (arXiv:2510.22414 adapted for SDBench)",
+  "total_cases": 100,
+  "splits": {
+    "validation": 20,
+    "test": 80,
+    "validationandtest": 100
+  },
+  "base_ophthalmic_visit_fee_usd": 185,
+  "overall_ground_truth_workup": {
+    "mean_total_cost_usd": 237.2,
+    "median_total_cost_usd": 185.0,
+    "min_total_cost_usd": 185.0,
+    "max_total_cost_usd": 865.0,
+    "mean_ancillary_cpt_cost_usd": 52.2,
+    "mean_bundled_exam_components_per_case": 4.95,
+    "mean_billable_ancillary_tests_per_case": 0.39
+  },
+  "by_subspecialty": {
+    "Paediatric ophthalmology and strabismus": {
+      "n_cases": 17,
+      "n_validation": 3,
+      "n_test": 14,
+      "mean_total_workup_cost_usd": 236.47,
+      "mean_ancillary_cpt_cost_usd": 51.47,
+      "mean_bundled_exams": 5.0,
+      "mean_ancillary_tests": 0.24,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 92.2,
+        "rater_after": 96.1,
+        "amie": 94.1
+      }
+    },
+    "Neuro-ophthalmology": {
+      "n_cases": 14,
+      "n_validation": 3,
+      "n_test": 11,
+      "mean_total_workup_cost_usd": 196.79,
+      "mean_ancillary_cpt_cost_usd": 11.79,
+      "mean_bundled_exams": 5.5,
+      "mean_ancillary_tests": 0.07,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 92.9,
+        "rater_after": 97.6,
+        "amie": 100.0
+      }
+    },
+    "External eye disease and cornea": {
+      "n_cases": 14,
+      "n_validation": 3,
+      "n_test": 11,
+      "mean_total_workup_cost_usd": 198.21,
+      "mean_ancillary_cpt_cost_usd": 13.21,
+      "mean_bundled_exams": 5.14,
+      "mean_ancillary_tests": 0.14,
+      "published_arxiv_2510_22414_top1_pct": {}
+    },
+    "Retina and vitreous": {
+      "n_cases": 12,
+      "n_validation": 2,
+      "n_test": 10,
+      "mean_total_workup_cost_usd": 227.08,
+      "mean_ancillary_cpt_cost_usd": 42.08,
+      "mean_bundled_exams": 4.42,
+      "mean_ancillary_tests": 0.33,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 91.7,
+        "rater_after": 97.2,
+        "amie": 83.3
+      }
+    },
+    "Glaucoma": {
+      "n_cases": 11,
+      "n_validation": 2,
+      "n_test": 9,
+      "mean_total_workup_cost_usd": 424.55,
+      "mean_ancillary_cpt_cost_usd": 239.55,
+      "mean_bundled_exams": 5.09,
+      "mean_ancillary_tests": 1.91,
+      "published_arxiv_2510_22414_top1_pct": {}
+    },
+    "Oculoplastics": {
+      "n_cases": 9,
+      "n_validation": 2,
+      "n_test": 7,
+      "mean_total_workup_cost_usd": 185.0,
+      "mean_ancillary_cpt_cost_usd": 0.0,
+      "mean_bundled_exams": 5.22,
+      "mean_ancillary_tests": 0.0,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 70.4,
+        "rater_after": 70.4,
+        "amie": 66.7
+      }
+    },
+    "Uveitis and ocular inflammation": {
+      "n_cases": 9,
+      "n_validation": 2,
+      "n_test": 7,
+      "mean_total_workup_cost_usd": 202.22,
+      "mean_ancillary_cpt_cost_usd": 17.22,
+      "mean_bundled_exams": 5.22,
+      "mean_ancillary_tests": 0.11,
+      "published_arxiv_2510_22414_top1_pct": {}
+    },
+    "Lens and cataract": {
+      "n_cases": 5,
+      "n_validation": 1,
+      "n_test": 4,
+      "mean_total_workup_cost_usd": 216.0,
+      "mean_ancillary_cpt_cost_usd": 31.0,
+      "mean_bundled_exams": 3.2,
+      "mean_ancillary_tests": 0.2,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 93.3,
+        "rater_after": 100.0,
+        "amie": 80.0
+      }
+    },
+    "Refractive surgery": {
+      "n_cases": 5,
+      "n_validation": 1,
+      "n_test": 4,
+      "mean_total_workup_cost_usd": 222.0,
+      "mean_ancillary_cpt_cost_usd": 37.0,
+      "mean_bundled_exams": 3.8,
+      "mean_ancillary_tests": 0.4,
+      "published_arxiv_2510_22414_top1_pct": {}
+    },
+    "Ophthalmic pathology and intraocular tumours": {
+      "n_cases": 4,
+      "n_validation": 1,
+      "n_test": 3,
+      "mean_total_workup_cost_usd": 275.0,
+      "mean_ancillary_cpt_cost_usd": 90.0,
+      "mean_bundled_exams": 5.75,
+      "mean_ancillary_tests": 0.75,
+      "published_arxiv_2510_22414_top1_pct": {
+        "rater_before": 66.7,
+        "rater_after": 75.0,
+        "amie": 50.0
+      }
+    }
+  },
+  "most_common_documented_exams_and_tests": [
+    [
+      "Best-corrected visual acuity (BCVA)",
+      92
+    ],
+    [
+      "Slit-lamp biomicroscopy (anterior segment)",
+      88
+    ],
+    [
+      "Intraocular pressure (tonometry)",
+      78
+    ],
+    [
+      "Dilated fundus examination (posterior segment)",
+      78
+    ],
+    [
+      "Pupillary examination (including RAPD)",
+      77
+    ],
+    [
+      "Extraocular motility and alignment exam",
+      57
+    ],
+    [
+      "Gonioscopy",
+      9
+    ],
+    [
+      "Hertel exophthalmometry",
+      9
+    ],
+    [
+      "Optical Coherence Tomography (OCT) - Macula/Retina",
+      9
+    ],
+    [
+      "Color vision testing (Ishihara / HRR)",
+      8
+    ],
+    [
+      "Cycloplegic / manifest refraction & retinoscopy",
+      6
+    ],
+    [
+      "Automated Perimetry / Visual Field Testing",
+      5
+    ],
+    [
+      "Fluorescein corneal staining / Seidel test",
+      5
+    ],
+    [
+      "Amsler Grid Testing",
+      3
+    ],
+    [
+      "Optical Coherence Tomography (OCT) - Optic Nerve / RNFL",
+      3
+    ],
+    [
+      "Fundus Autofluorescence (FAF)",
+      2
+    ],
+    [
+      "Corneal Topography / Tomography (Pentacam)",
+      2
+    ],
+    [
+      "CT Head / Orbits",
+      1
+    ],
+    [
+      "Ocular Ultrasound (B-scan / A-scan / UBM)",
+      1
+    ],
+    [
+      "Corneal Pachymetry",
+      1
+    ]
+  ]
+}

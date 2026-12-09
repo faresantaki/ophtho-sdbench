@@ -1,0 +1,21 @@
+# Secrets and environment
+.env
+.env.*
+!.env.example
+
+# Runtime databases and study exports
+*.sqlite3
+*.sqlite3-*
+*.db
+outputs/
+results/
+runtime/
+
+# Build and dependency artifacts
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.tsbuildinfo
